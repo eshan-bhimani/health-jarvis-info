@@ -50,7 +50,7 @@ node tests/demo.js
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Open [the local tour](http://127.0.0.1:8080/). No package installation or API key is required. The JavaScript tests exercise rendering and interactions with a minimal DOM substitute. Visual layout still needs browser testing.
+Open [the local tour](http://127.0.0.1:8080/). No package installation or API key is required. The JavaScript tests exercise rendering and interactions with a minimal DOM substitute. CI also runs real Chrome layout checks on both the tour and the seven demo screens. Download the dashboard-previews artifact from a successful run for synthetic screenshots.
 
 ## Scope and next steps
 
@@ -58,7 +58,7 @@ This repository contains the working web demo, an offline edition of the sync en
 
 The demo uses precomputed sample scores. Changing the plan or journal does not recalculate historical readings. Readiness and muscle activity are illustrative fitness estimates. They have no clinical validation.
 
-- [ ] Add browser regression tests at compact and full desktop widths.
+- [x] Run browser layout checks at compact and full desktop widths in [GitHub Actions](https://github.com/eshan-bhimani/health-jarvis-info/actions/workflows/checks.yml).
 - [ ] Show which inputs contributed to each readiness estimate.
 - [ ] Package a self-contained onboarding flow before broader distribution.
 
