@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 736" font-family="Helvetica Neue,Arial,sans-serif" fill="white">
+<title>Health Jarvis · Illustrated Mac preview with synthetic data</title>
+<defs>
+<linearGradient id="sky" x2=".95" y2="1"><stop stop-color="#103550"/><stop offset=".42" stop-color="#126395"/><stop offset=".75" stop-color="#2636a0"/><stop offset="1" stop-color="#081743"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#536173"/><stop offset=".08" stop-color="#d1dbe4"/><stop offset=".5" stop-color="#647080"/><stop offset=".93" stop-color="#d1dbe4"/><stop offset="1" stop-color="#536173"/></linearGradient>
+<linearGradient id="base" x2="0" y2="1"><stop stop-color="#ced9e5"/><stop offset=".4" stop-color="#8996aa"/><stop offset="1" stop-color="#253141"/></linearGradient>
+<linearGradient id="mist" x2="0" y2="1"><stop stop-color="#73ffe9" stop-opacity=".46"/><stop offset="1" stop-color="#91ffff" stop-opacity="0"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#52e9fa"/><stop offset="1" stop-color="#63f9fe" stop-opacity="0"/></radialGradient>
+<clipPath id="screen"><rect x="89" y="21" width="1022" height="664" rx="19"/></clipPath></defs>
+<rect x="74" y="6" width="1052" height="694" rx="32" fill="#080b13" stroke="url(#edge)" stroke-width="3"/>
+<g clip-path="url(#screen)"><rect x="89" y="21" width="1022" height="664" fill="url(#sky)"/>
+<ellipse cx="777" cy="378" rx="621" ry="134" transform="rotate(-30 777 378)" fill="url(#halo)"/>
+<ellipse cx="132" cy="578" rx="345" ry="332" fill="url(#halo)" opacity=".56"/>
+<path d="M89 21H1111V59H89Z" fill="#07172e" opacity=".7"/>
+<circle cx="112" cy="40" r="6" fill="#ff655e"/>
+<circle cx="131" cy="40" r="6" fill="#ffbd43"/>
+<circle cx="150" cy="40" r="6" fill="#39cc60"/>
+<text x="600" y="45" font-size="14" font-weight="600" fill="#c3e2ff" text-anchor="middle">Health Jarvis</text>
+<path d="M120 95h8l5-14 6 26 5-12h8" stroke="#95fff2" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<text x="162" y="102" font-size="24" font-weight="700" fill="#ffffff" text-anchor="start">Jarvis</text>
+<text x="1080" y="101" font-size="15" font-weight="500" fill="#99ffed" text-anchor="end">Synthetic data</text>
+<text x="120" y="144" font-size="16" font-weight="500" fill="#c3e2ff" text-anchor="start">Sunday, May 17</text>
+<text x="120" y="190" font-size="40" font-weight="650" fill="#ffffff" text-anchor="start">Daily overview</text>
+<rect x="120" y="216" width="291" height="376" rx="22" fill="#03415b" fill-opacity=".57" stroke="#e4fcff" stroke-opacity=".25"/>
+<rect x="425" y="216" width="290" height="376" rx="20" fill="#062149" fill-opacity=".57" stroke="#e4fcff" stroke-opacity=".25"/>
+<rect x="729" y="216" width="351" height="185" rx="22" fill="#15296b" fill-opacity=".57" stroke="#e4fcff" stroke-opacity=".25"/>
+<rect x="729" y="415" width="209" height="177" rx="20" fill="#062149" fill-opacity=".57" stroke="#e4fcff" stroke-opacity=".25"/>
+<rect x="952" y="415" width="128" height="177" rx="22" fill="#bcddff" fill-opacity=".94" stroke="#e4fcff" stroke-opacity=".25"/>
+<text x="141" y="252" font-size="19" font-weight="650" fill="#ffffff" text-anchor="start">Readiness</text>
+<text x="445" y="252" font-size="19" font-weight="650" fill="#ffffff" text-anchor="start">Your usual range</text>
+<text x="749" y="252" font-size="19" font-weight="650" fill="#ffffff" text-anchor="start">Heart rate variability</text>
+<text x="749" y="449" font-size="19" font-weight="650" fill="#ffffff" text-anchor="start">Sleep</text>
+<path d="M265 289v17" transform="rotate(0.0 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(3.6 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(7.2 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(10.8 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(14.4 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v17" transform="rotate(18.0 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(21.6 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(25.2 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(28.8 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(32.4 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v17" transform="rotate(36.0 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(39.6 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(43.2 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(46.8 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(50.4 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v17" transform="rotate(54.0 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(57.6 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(61.2 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(64.8 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(68.4 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v17" transform="rotate(72.0 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(75.6 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(79.2 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(82.8 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(86.4 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v17" transform="rotate(90.0 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(93.6 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(97.2 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(100.8 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(104.4 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v17" transform="rotate(108.0 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(111.6 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(115.2 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(118.8 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(122.4 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v17" transform="rotate(126.0 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(129.6 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(133.2 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(136.8 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(140.4 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v17" transform="rotate(144.0 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(147.6 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(151.2 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(154.8 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(158.4 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v17" transform="rotate(162.0 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(165.6 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(169.2 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(172.8 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(176.4 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v17" transform="rotate(180.0 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(183.6 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(187.2 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(190.8 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(194.4 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v17" transform="rotate(198.0 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(201.6 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(205.2 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(208.8 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(212.4 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v17" transform="rotate(216.0 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(219.6 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(223.2 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(226.8 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(230.4 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v17" transform="rotate(234.0 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(237.6 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(241.2 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(244.8 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(248.4 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v17" transform="rotate(252.0 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(255.6 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(259.2 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(262.8 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(266.4 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v17" transform="rotate(270.0 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(273.6 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(277.2 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(280.8 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(284.4 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v17" transform="rotate(288.0 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(291.6 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(295.2 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(298.8 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(302.4 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v17" transform="rotate(306.0 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(309.6 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(313.2 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(316.8 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(320.4 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v17" transform="rotate(324.0 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(327.6 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(331.2 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(334.8 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(338.4 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v17" transform="rotate(342.0 265 402)" stroke="#99ffed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(345.6 265 402)" stroke="#568999" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(349.2 265 402)" stroke="#568999" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(352.8 265 402)" stroke="#568999" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M265 289v10" transform="rotate(356.4 265 402)" stroke="#568999" stroke-width="2.6" stroke-linecap="round"/>
+<text x="265" y="422" font-size="81" font-weight="300" fill="white" text-anchor="middle">96</text>
+<text x="265" y="450" font-size="15" font-weight="500" fill="#c3e2ff" text-anchor="middle">out of 100</text>
+<text x="265" y="562" font-size="15" font-weight="500" fill="#c3e2ff" text-anchor="middle">Sleep target · 7–8 hours</text>
+<text x="445" y="299" font-size="15" font-weight="500" fill="#ffffff" text-anchor="start">Heart rate variability</text>
+<text x="694" y="299" font-size="15" font-weight="650" fill="white" text-anchor="end">76 ms</text>
+<rect x="445" y="316" width="249" height="5" rx="2.5" fill="#52789e"/>
+<rect x="495" y="316" width="149" height="5" rx="2.5" fill="#90bfd8"/>
+<circle cx="644" cy="318" r="6" fill="#99ffed"/>
+<text x="445" y="372" font-size="15" font-weight="500" fill="#ffffff" text-anchor="start">Resting heart rate</text>
+<text x="694" y="372" font-size="15" font-weight="650" fill="white" text-anchor="end">50 bpm</text>
+<rect x="445" y="389" width="249" height="5" rx="2.5" fill="#52789e"/>
+<rect x="495" y="389" width="149" height="5" rx="2.5" fill="#90bfd8"/>
+<circle cx="494" cy="391" r="6" fill="#99ffed"/>
+<text x="445" y="445" font-size="15" font-weight="500" fill="#ffffff" text-anchor="start">Breathing</text>
+<text x="694" y="445" font-size="15" font-weight="650" fill="white" text-anchor="end">14 /min</text>
+<rect x="445" y="462" width="249" height="5" rx="2.5" fill="#52789e"/>
+<rect x="495" y="462" width="149" height="5" rx="2.5" fill="#90bfd8"/>
+<circle cx="532" cy="464" r="6" fill="#99ffed"/>
+<text x="445" y="518" font-size="15" font-weight="500" fill="#ffffff" text-anchor="start">Blood oxygen</text>
+<text x="694" y="518" font-size="15" font-weight="650" fill="white" text-anchor="end">99%</text>
+<rect x="445" y="535" width="249" height="5" rx="2.5" fill="#52789e"/>
+<rect x="495" y="535" width="149" height="5" rx="2.5" fill="#90bfd8"/>
+<circle cx="644" cy="537" r="6" fill="#99ffed"/>
+<text x="749" y="287" font-size="25" font-weight="500" fill="#ffffff" text-anchor="start">76 ms</text>
+<text x="1058" y="283" font-size="14" font-weight="500" fill="#c3e2ff" text-anchor="end">14d      30d      90d</text>
+<polygon points="750,387 750.0,356.2 773.5,351.0 797.0,335.4 820.5,356.2 844.0,377.0 867.5,353.6 891.0,338.0 914.5,358.8 938.0,358.8 961.5,325.0 985.0,319.8 1008.5,340.6 1032.0,330.2 1055.5,304.2 1055.5,387" fill="url(#mist)"/><polyline points="750.0,356.2 773.5,351.0 797.0,335.4 820.5,356.2 844.0,377.0 867.5,353.6 891.0,338.0 914.5,358.8 938.0,358.8 961.5,325.0 985.0,319.8 1008.5,340.6 1032.0,330.2 1055.5,304.2" stroke="#99ffed" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<text x="749" y="481" font-size="24" font-weight="500" fill="#ffffff" text-anchor="start">8h 32m</text>
+<rect x="749" y="545.7" width="9" height="27.3" fill="#e0f8ff" rx="2"/>
+<rect x="749" y="537.3" width="9" height="8.5" fill="#968afa" rx="2"/>
+<rect x="749" y="526.0" width="9" height="11.3" fill="#73caff" rx="2"/>
+<rect x="761" y="542.3" width="9" height="30.7" fill="#e0f8ff" rx="2"/>
+<rect x="761" y="532.7" width="9" height="9.5" fill="#968afa" rx="2"/>
+<rect x="761" y="520.0" width="9" height="12.7" fill="#73caff" rx="2"/>
+<rect x="773" y="538.2" width="9" height="34.8" fill="#e0f8ff" rx="2"/>
+<rect x="773" y="527.4" width="9" height="10.8" fill="#968afa" rx="2"/>
+<rect x="773" y="513.0" width="9" height="14.4" fill="#73caff" rx="2"/>
+<rect x="785" y="551.0" width="9" height="22.0" fill="#e0f8ff" rx="2"/>
+<rect x="785" y="544.1" width="9" height="6.8" fill="#968afa" rx="2"/>
+<rect x="785" y="535.0" width="9" height="9.1" fill="#73caff" rx="2"/>
+<rect x="797" y="547.5" width="9" height="25.5" fill="#e0f8ff" rx="2"/>
+<rect x="797" y="539.6" width="9" height="7.9" fill="#968afa" rx="2"/>
+<rect x="797" y="529.0" width="9" height="10.6" fill="#73caff" rx="2"/>
+<rect x="809" y="539.9" width="9" height="33.1" fill="#e0f8ff" rx="2"/>
+<rect x="809" y="529.7" width="9" height="10.3" fill="#968afa" rx="2"/>
+<rect x="809" y="516.0" width="9" height="13.7" fill="#73caff" rx="2"/>
+<rect x="821" y="535.3" width="9" height="37.7" fill="#e0f8ff" rx="2"/>
+<rect x="821" y="523.6" width="9" height="11.7" fill="#968afa" rx="2"/>
+<rect x="821" y="508.0" width="9" height="15.6" fill="#73caff" rx="2"/>
+<rect x="833" y="540.5" width="9" height="32.5" fill="#e0f8ff" rx="2"/>
+<rect x="833" y="530.4" width="9" height="10.1" fill="#968afa" rx="2"/>
+<rect x="833" y="517.0" width="9" height="13.4" fill="#73caff" rx="2"/>
+<rect x="845" y="545.2" width="9" height="27.8" fill="#e0f8ff" rx="2"/>
+<rect x="845" y="536.5" width="9" height="8.6" fill="#968afa" rx="2"/>
+<rect x="845" y="525.0" width="9" height="11.5" fill="#73caff" rx="2"/>
+<rect x="857" y="536.5" width="9" height="36.5" fill="#e0f8ff" rx="2"/>
+<rect x="857" y="525.1" width="9" height="11.3" fill="#968afa" rx="2"/>
+<rect x="857" y="510.0" width="9" height="15.1" fill="#73caff" rx="2"/>
+<rect x="869" y="540.5" width="9" height="32.5" fill="#e0f8ff" rx="2"/>
+<rect x="869" y="530.4" width="9" height="10.1" fill="#968afa" rx="2"/>
+<rect x="869" y="517.0" width="9" height="13.4" fill="#73caff" rx="2"/>
+<rect x="881" y="544.6" width="9" height="28.4" fill="#e0f8ff" rx="2"/>
+<rect x="881" y="535.8" width="9" height="8.8" fill="#968afa" rx="2"/>
+<rect x="881" y="524.0" width="9" height="11.8" fill="#73caff" rx="2"/>
+<rect x="893" y="541.1" width="9" height="31.9" fill="#e0f8ff" rx="2"/>
+<rect x="893" y="531.2" width="9" height="9.9" fill="#968afa" rx="2"/>
+<rect x="893" y="518.0" width="9" height="13.2" fill="#73caff" rx="2"/>
+<rect x="905" y="533.0" width="9" height="40.0" fill="#e0f8ff" rx="2"/>
+<rect x="905" y="520.6" width="9" height="12.4" fill="#968afa" rx="2"/>
+<rect x="905" y="504.0" width="9" height="16.6" fill="#73caff" rx="2"/>
+<text x="1016" y="450" font-size="18" font-weight="600" fill="#143864" text-anchor="middle">Steps</text>
+<circle cx="1016" cy="519" r="45" fill="none" stroke="#4c87cb" stroke-width="6"/>
+<text x="1016" y="526" font-size="20" font-weight="600" fill="#143864" text-anchor="middle">16,647</text>
+<rect x="245" y="611" width="710" height="54" rx="27" fill="#061d42" fill-opacity=".85" stroke="#e4fcff" stroke-opacity=".25"/>
+<rect x="253" y="618" width="90" height="40" rx="20" fill="#97ceff" fill-opacity=".33" stroke="#e4fcff" stroke-opacity=".25"/>
+<text x="298" y="644" font-size="16" font-weight="550" fill="white" text-anchor="middle">Today</text>
+<text x="398" y="644" font-size="16" font-weight="550" fill="white" text-anchor="middle">Check-in</text>
+<text x="498" y="644" font-size="16" font-weight="550" fill="white" text-anchor="middle">Training</text>
+<text x="598" y="644" font-size="16" font-weight="550" fill="white" text-anchor="middle">Routes</text>
+<text x="698" y="644" font-size="16" font-weight="550" fill="white" text-anchor="middle">Plan</text>
+<text x="798" y="644" font-size="16" font-weight="550" fill="white" text-anchor="middle">Calendar</text>
+<text x="898" y="644" font-size="16" font-weight="550" fill="white" text-anchor="middle">Sources</text>
+</g><path d="M8 684H1192V695Q1172 719 1100 719H100Q28 719 8 695Z" fill="url(#base)"/><path d="M500 684H700Q698 697 682 697H518Q502 697 500 684" fill="#505967"/></svg>

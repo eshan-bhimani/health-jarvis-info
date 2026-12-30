@@ -1,6 +1,50 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="referrer" content="no-referrer"><title>Personal health and training dashboard · Health Jarvis</title>
-<style>body{margin:0;background:radial-gradient(ellipse at top left,#16536f,transparent 70%),#081833;color:#f1f8ff;font:17px/1.6 system-ui;min-height:100vh}main{max-width:640px;margin:auto;padding:9vh 6vw}article{padding:clamp(20px,5vw,42px);background:#ffffff0c;border:1px solid #ffffff38;border-radius:28px}h1{font-size:clamp(32px,6vw,46px);letter-spacing:-.045em;line-height:1.1}h2{font-size:20px;margin-top:28px}a,header{color:#94fff0}header{font-weight:650;margin-bottom:26px}nav{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px}</style></head>
-<body><main><header>Health Jarvis</header><article><h1>Personal health and training dashboard</h1><p>Health Jarvis is a private Mac application for one person to review their own sleep, heart measurements, activity and training history.</p><p>With permission, the app reads Google Health data to show trends, workout summaries and exercise routes. The dashboard runs locally on the owner’s Mac.</p><p>This site provides information only. It does not display health records or offer public sign-up.</p></article>
-<nav><a href="./">Home</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></nav></main></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Health Jarvis — Training and recovery for Mac</title>
+<meta name="description" content="Explore a local-first macOS dashboard for running, strength and recovery. Try 120 days of synthetic data and inspect the Python and SQLite sync engine.">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header><a class="brand" href="./"><img src="assets/mark.svg" width="34" height="34" alt="">Health Jarvis</a>
+<nav aria-label="Main"><a href="#tour">Product tour</a><a href="#engineering">Engineering</a><a class="source" href="https://github.com/eshan-bhimani/health-jarvis-info">GitHub ↗</a></nav></header>
+<main>
+<section class="hero">
+<div class="sky" aria-hidden="true"></div>
+<p class="eyebrow">A personal fitness dashboard for Mac</p>
+<h1>Training meets <span>recovery.</span></h1>
+<p class="lead">See how your runs, strength sessions and sleep fit together.<br> Health Jarvis keeps your training history on your Mac.</p>
+<div class="actions"><a class="primary" href="demo.html">Try the demo <span aria-hidden="true">→</span></a><a class="secondary" href="#engineering">How it works</a></div>
+<small>120 days of synthetic data · No sign-in required</small>
+<a class="visual" href="demo.html" aria-label="Open the interactive dashboard demo"><img src="assets/mac.svg" width="1200" height="736" alt="Illustrated Mac preview with a readiness dial, personal ranges and sleep stages"></a>
+</section>
+<section class="wrap" id="tour">
+<p class="eyebrow">Product tour</p>
+<h2>Follow a training week.</h2>
+<p class="sub">I built Health Jarvis to answer a question I kept asking while training for a half marathon. How does my running week look alongside my strength work and sleep?</p>
+<div class="tiles">
+<a href="demo.html#today">
+<svg viewBox="0 0 260 100" aria-hidden="true"><path class="guide" d="M0 20h260M0 50h260M0 80h260"/><path class="line" d="M2 59L21 53 41 35 61 59 81 83 101 56 121 38 141 62 161 62 181 23 201 17 221 41 241 29 258 3"/></svg>
+<h3>Compare your vitals <b>↗</b></h3><p>Select resting heart rate, then switch from 14 to 90 days to put one morning in perspective.</p></a>
+<a href="demo.html#training">
+<svg viewBox="0 0 260 100" aria-hidden="true"><path class="guide" d="M0 20h260M0 50h260M0 80h260"/><path d="M16 90V60M48 90V43M80 90V50M112 90V22M144 90V58M176 90V32M208 90V27M240 90V10" stroke="#8cafff" stroke-width="19" stroke-linecap="round"/></svg>
+<h3>Review the week <b>↗</b></h3><p>Compare eight weeks of running mileage, then see the strength sessions and sleep behind the latest week.</p></a>
+<a href="demo.html#routes">
+<svg viewBox="0 0 260 100" aria-hidden="true"><defs><linearGradient id="pace"><stop stop-color="#7696ff"/><stop offset="1" stop-color="#6cf9db"/></linearGradient></defs><path d="M54 76Q25 38 83 37T151 12Q233 10 209 55T141 76Q85 110 54 76Z" stroke="url(#pace)" fill="none" stroke-width="5"/><circle cx="54" cy="76" r="6" fill="white"/></svg>
+<h3>Trace a long run <b>↗</b></h3><p>Follow pace changes along a simulated route. Open a workout to inspect the distance, duration and pace.</p></a>
+</div></section>
+<section class="wrap" id="engineering">
+<p class="eyebrow">Engineering</p>
+<h2>What if sync stops halfway?</h2>
+<p class="sub">The Mac app saves each page of readings and its next-page cursor in the same SQLite transaction. If a download stops, the next run can pick up at the last committed page.</p>
+<div class="pipeline"><div><strong>Google Health</strong>Read-only access</div><i>→</i><div><strong>Python</strong>Hourly sync with retries</div><i>→</i><div><strong>SQLite</strong>Local records and cursors</div><i>→</i><div><strong>Swift + WebKit</strong>Dashboard on Mac</div></div>
+<p class="sub">The public demo skips the sync pipeline. It draws fictional routes from mathematical curves and keeps edits in memory. Reload to start over.</p>
+<a class="textlink" href="https://github.com/eshan-bhimani/health-jarvis-info/tree/main/engine">Inspect the sync engine and tests ↗</a>
+</section>
+</main>
+<footer><div>Built by <a href="https://github.com/eshan-bhimani">Eshan Bhimani ↗</a></div><nav aria-label="Footer"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="demo.html">Try demo →</a></nav></footer>
+</body></html>
